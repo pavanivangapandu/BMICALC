@@ -1,0 +1,100 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#39bbc9;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    
+}
+
+
+.heading{
+    text-align:center;
+    font-size:40px;
+    margin-top:10px;
+}
+
+.container{
+    width:65%;
+    margin: auto;
+    background:#D4DE95;
+    border:2px solid #000;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+.input{
+    text-align:center;
+}
+
+.input h3{
+    font-size:40px;
+    margin-top:20px;
+}
+
+select{
+    margin:10px;
+    padding:5px;
+    font-size:16px;
+}
+
+#height,
+#weight{
+    width:250px;
+    height:45px;
+    margin:10px;
+    padding:10px;
+    font-size:18px;
+    border:2px solid #3D4127;
+    border-radius:10px;
+}
+
+button{
+    font-size:30px;
+    color:#e0e5c0;
+    background:#636B2F;
+    margin:25px 10px;
+    padding:10px 20px;
+    border:2px solid #3D4127;
+    border-radius:10px;
+    cursor:pointer;
+    transition:0.3s;
+    
+}
+
+button:hover{
+    background:#BAC095;
+    color:#636B2F;
+    transform:translateY(-3px);
+}
+
+.output{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    margin-top:20px;
+}
+
+.result-box{
+    text-align:center;
+    margin-bottom: 10px;
+}
+
+.result-box h3{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+.result-box p{
+    min-width:150px;
+    min-height:60px;
+    padding:15px;
+    font-size:24px;
+    border:2px solid #3D4127;
+    border-radius:10px;
+    background:#e0e5c0;
+}
